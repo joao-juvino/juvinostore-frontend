@@ -1,0 +1,78 @@
+.ant-btn {
+    color: var(--highlight-color) !important;
+}
+
+.ant-btn:hover {
+    background-color: var(--highlight-color) !important;
+    border-color: var(--highlight-color) !important;
+    color: white !important;
+}
+
+.ant-btn-primary {
+    background-color: var(--highlight-color) !important;
+    border-color: var(--highlight-color) !important;
+    color: white !important;
+}
+
+.ant-btn-primary:hover,
+.ant-btn-primary:focus {
+    background-color: var(--highlight-hover) !important;
+    border-color: var(--highlight-hover) !important;
+}
+
+.ant-btn-link {
+    color: var(--highlight-color) !important;
+}
+
+.ant-btn-link:hover {
+    color: var(--highlight-hover) !important;
+}
+
+.ant-input:focus,
+.ant-input-focused {
+    border-color: var(--highlight-color) !important;
+    box-shadow: 0 0 0 2px rgba(34, 197, 94, 0.2) !important;
+}
+
+.anticon {
+    color: var(--highlight-color) !important;
+}
+
+.ant-table-row:hover {
+    background-color: var(--highlight-soft) !important;
+}
+
+.ant-dropdown-menu {
+    border-color: var(--highlight-color) !important;
+}
+
+.ant-pagination-item {
+    border: 1px solid var(--highlight-color) !important;
+}
+
+.ant-pagination-item a {
+    color: var(--highlight-color) !important;
+}
+
+.ant-pagination-item:hover {
+    background-color: var(--highlight-color) !important;
+}
+
+.ant-pagination-item:hover a {
+    color: white !important;
+}
+
+.ant-pagination-item-active a {
+    background-color: var(--highlight-color) !important;
+    font-weight: normal !important;
+    color: white !important;
+}
+
+.ant-pagination-prev,
+.ant-pagination-next {
+    border: 1px solid var(--highlight-color) !important;
+}
+
+.ant-pagination-item-link {
+    background-color: white !important;
+}
