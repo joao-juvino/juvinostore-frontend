@@ -54,7 +54,7 @@ export default function Home() {
                 </div>
                 <Title
                     level={2}
-                    className="border-b-3 border-[var(--highlight-color)] !pb-5"
+                    className="justify-center border-b-3 border-[var(--highlight-color)] !m-0"
                 >
                     Pedidos dos clientes
                 </Title>
